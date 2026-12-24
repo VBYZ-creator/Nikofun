@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6c4df6">
+  <meta name="description" content="NIKOFUN — play, explore and have fun.">
+  <title>NIKOFUN — Play. Explore. Have Fun.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NIKOFUN home"><span class="brand-mark">N</span><span>NIKO<span class="brand-light">FUN</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a><a href="#games">Games</a><a href="#rewards">Rewards</a><a href="#community">Community</a>
+    </nav>
+    <div class="top-actions">
+      <div class="coin-pill" title="Your coins"><span>🪙</span><strong id="coin-count">0</strong></div>
+      <button class="menu-button" id="menu-toggle" aria-label="Open menu">☰</button>
+      <a class="join-button" href="#games">Play now <span>↗</span></a>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#home">Home</a><a href="#games">Games</a><a href="#rewards">Rewards</a><a href="#community">Community</a>
+  </nav>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> YOUR HAPPY PLACE ON THE INTERNET</div>
+        <h1>Big fun.<br><span class="gradient-text">One place.</span></h1>
+        <p class="hero-description">Play games, collect rewards and discover something fun every day. Welcome to your new favorite hangout.</p>
+        <div class="hero-buttons">
+          <a class="primary-button" href="#games">Explore games <span>→</span></a>
+          <a class="secondary-button" href="#rewards">Get daily coins</a>
+        </div>
+        <div class="hero-proof"><span class="avatar-stack"><i>😎</i><i>🐸</i><i>🦊</i></span><span><strong>Your next adventure starts here.</strong><br><small>A fresh little corner of the internet.</small></span></div>
+      </div>
+      <div class="hero-art" aria-label="Colorful playful illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="float-card card-game"><span>🎮</span><b>GAME ON!</b><small>Let’s play</small></div>
+        <div class="float-card card-star">✦</div>
+        <div class="float-card card-heart">💜</div>
+        <div class="planet"><div class="planet-face">☺</div><div class="planet-ring"></div></div>
+        <div class="mini-planet">🌈</div>
+        <div class="hero-tag">PLAY • SHARE • REPEAT</div>
+      </div>
+    </section>
+
+    <section class="quick-stats section-wrap">
+      <div><span class="stat-icon purple">🎯</span><span><b>Quick games</b><small>Jump right in</small></span></div>
+      <div><span class="stat-icon orange">🎁</span><span><b>Daily rewards</b><small>Come back for more</small></span></div>
+      <div><span class="stat-icon green">✨</span><span><b>Good vibes</b><small>Made for fun</small></span></div>
+    </section>
+
+    <section class="content-section section-wrap" id="games">
+      <div class="section-heading"><div><div class="eyebrow">PICK YOUR NEXT ADVENTURE</div><h2>Let’s play something.</h2><p>Choose a game and take a little break.</p></div><span class="heading-emoji">🕹️</span></div>
+      <div class="game-grid">
+        <article class="game-card featured-game">
+          <div class="game-art tic-art"><span class="tic-symbol">×</span><span class="tic-symbol">○</span><span class="tic-symbol">×</span><span class="tic-symbol">○</span><span class="tic-symbol">×</span><span class="tic-symbol">○</span></div>
+          <div class="game-info"><div><span class="game-category">PUZZLE • 2 PLAYERS</span><h3>Tic-Tac-Toe</h3><p>Can you get three in a row?</p></div><button class="play-button" id="open-tictactoe">Play game <span>→</span></button></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art coming-art"><span>🎲</span><span class="coming-label">COMING SOON</span></div>
+          <div class="game-info"><div><span class="game-category">BOARD GAME</span><h3>Ludo Party</h3><p>Bring everyone to the board.</p></div><button class="play-button disabled-button" disabled>Coming soon</button></div>
+        </article>
+        <article class="game-card">
+          <div class="game-art race-art"><span>🏎️</span><span class="speed-lines">〰〰〰</span></div>
+          <div class="game-info"><div><span class="game-category">ARCADE</span><h3>Speed Rush</h3><p>Get ready to race.</p></div><button class="play-button disabled-button" disabled>Coming soon</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reward-section" id="rewards">
+      <div class="reward-inner section-wrap">
+        <div class="reward-copy"><div class="eyebrow light-eyebrow">A LITTLE SOMETHING FOR YOU</div><h2>Show up. <span>Get rewarded.</span></h2><p>Claim your daily NIKOFUN coins. Save them for future game extras and fun customizations.</p><button class="reward-button" id="claim-reward">🎁 Claim daily reward</button><small id="reward-message" aria-live="polite">One reward per day on this device.</small></div>
+        <div class="reward-visual"><div class="coin-big">N</div><span class="coin-small coin-a">✦</span><span class="coin-small coin-b">🪙</span><div class="reward-bubble">+25<br><small>COINS</small></div></div>
+      </div>
+    </section>
+
+    <section class="community-section section-wrap" id="community">
+      <div class="community-card"><div class="community-icon">💌</div><div><div class="eyebrow">GOOD TIMES ARE BETTER TOGETHER</div><h2>Bring a friend along.</h2><p>Share NIKOFUN with someone who could use a little fun today.</p></div><button class="share-button" id="share-site">Share NIKOFUN <span>↗</span></button></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">N</span><span>NIKO<span class="brand-light">FUN</span></span></a><span>Play. Explore. Have fun.</span><span>© <span id="year"></span> NIKOFUN • Early preview</span></footer>
+
+  <div class="modal-backdrop" id="game-modal" hidden>
+    <section class="game-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-modal" id="close-game" aria-label="Close game">×</button>
+      <div class="eyebrow">NIKOFUN MINI GAME</div><h2 id="modal-title">Tic-Tac-Toe</h2>
+      <p class="game-status" id="game-status" aria-live="polite">Player X's turn</p>
+      <div class="tic-board" id="tic-board" role="group" aria-label="Tic-Tac-Toe board">
+        <button class="tic-cell" data-cell="0" aria-label="Top left"></button><button class="tic-cell" data-cell="1" aria-label="Top middle"></button><button class="tic-cell" data-cell="2" aria-label="Top right"></button>
+        <button class="tic-cell" data-cell="3" aria-label="Middle left"></button><button class="tic-cell" data-cell="4" aria-label="Center"></button><button class="tic-cell" data-cell="5" aria-label="Middle right"></button>
+        <button class="tic-cell" data-cell="6" aria-label="Bottom left"></button><button class="tic-cell" data-cell="7" aria-label="Bottom middle"></button><button class="tic-cell" data-cell="8" aria-label="Bottom right"></button>
+      </div>
+      <button class="primary-button reset-button" id="reset-game">Play again ↻</button>
+      <small class="local-note">Two players, taking turns on this device.</small>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
